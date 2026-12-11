@@ -1,0 +1,6 @@
+{
+  "name": "Bible Quiz Master",
+  "description": "Learn the Bible, test your knowledge across 66 books and progressive learning tracks, search Scripture by topic, explore Kids Mode, and earn verified bilingual achievement certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
